@@ -1,0 +1,17 @@
+[
+  {"url": "Engine/Config/StagedBuild_UETests.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471", "br": 0},
+  {"url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72", "br": 118561},
+  {"url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 818266, "sha1": "f0de926f3308c100ade58fb37a755f5907886c34", "br": 118325, "tier": "deferred"},
+  {"url": "UETests/Binaries/Wasm/UETests-Wasm-Shipping.js", "size": 278086, "sha1": "1907dfa33d889db20694060b82f19d265830fd4a", "br": 61074},
+  {"url": "UETests/Binaries/Wasm/UETests-Wasm-Shipping.wasm", "size": 139354200, "sha1": "97a4fec680ecd135b9d440a6a0a74ffbae75dfdf", "br": 32830760, "code": "0c55dec88ffa38fb74b20ac71cd61e23ccdd5707"},
+  {"url": "UETests/Content/Paks/UETests-Wasm.pak", "size": 9165712, "sha1": "959ab3f8b117dd813a9fe02639641ef94acc9152", "br": 0},
+  {"url": "UETests/Content/Paks/UETests-Wasm.ucas", "size": 32375264, "sha1": "560a1f3bd108f5f47b3b900a91f3133748e170df", "br": 0},
+  {"url": "UETests/Content/Paks/UETests-Wasm.utoc", "size": 122060, "sha1": "bef1486e19cb0d2bee0e269d7b07feb3315dbe49", "br": 66524},
+  {"url": "UETests/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff", "br": 0},
+  {"url": "UETests/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313", "br": 0},
+  {"url": "UETests/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5518762, "sha1": "be0a3badc8f831d138b00dd2920266c005e6307e", "br": 3243263, "tier": "deferred"},
+  {"url": "UETests/Content/ShaderArchive-UETests-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 1747504, "sha1": "d41c39b5dffdb4e4ccb3801954b60c721b6e940a", "br": 1007703, "tier": "deferred"},
+  {"url": "UETests/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 22476, "sha1": "9526c06b5d37dc55eaa28e4078954589c26efb15", "br": 7627, "tier": "deferred"},
+  {"url": "UETests/Content/ShaderTypeInfo-UETests-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 7384, "sha1": "d5f1e823ed3393fb3cb30eec4a2badfd7d155b48", "br": 1030, "tier": "deferred"},
+  {"url": "art/home.png", "size": 3304982, "sha1": "04c3d5e5b9499b21845134c43db97091b243bad5", "br": 0}
+]
