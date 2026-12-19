@@ -62,6 +62,8 @@ jobs:
           grep -Fq './webgl/play.js' start.html
           curl --max-time 30 -fsSL "$root/unreal.html?v=$GITHUB_SHA" -o unreal.html
           grep -Fq 'name="ue-sw-isolation" content="1"' unreal.html
+          curl --max-time 30 -fsSL "$root/sw.js?v=$GITHUB_SHA" -o worker.js
+          grep -Fq "path === scope + 'unreal.html'" worker.js
           curl --max-time 30 -fsSL "$root/webgl/sim.wasm?v=$GITHUB_SHA" -o sim.wasm
           node -e 'if (!WebAssembly.validate(require("node:fs").readFileSync("sim.wasm"))) process.exit(1)'
           curl --max-time 30 -fsSL "$root/webgl/play.js?v=$GITHUB_SHA" -o play.mjs
