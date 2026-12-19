@@ -59,6 +59,12 @@ jobs:
           done
           test "$live" = "$GITHUB_SHA"
           curl --max-time 30 -fsSL "$root/?v=$GITHUB_SHA" -o start.html
-          grep -Fq 'name="ue-sw-isolation" content="1"' start.html
+          grep -Fq './webgl/play.js' start.html
+          curl --max-time 30 -fsSL "$root/unreal.html?v=$GITHUB_SHA" -o unreal.html
+          grep -Fq 'name="ue-sw-isolation" content="1"' unreal.html
+          curl --max-time 30 -fsSL "$root/webgl/sim.wasm?v=$GITHUB_SHA" -o sim.wasm
+          node -e 'if (!WebAssembly.validate(require("node:fs").readFileSync("sim.wasm"))) process.exit(1)'
+          curl --max-time 30 -fsSL "$root/webgl/play.js?v=$GITHUB_SHA" -o play.mjs
+          node --check play.mjs
           curl --max-time 30 -fsSL -r 0-31 "$root/UETests/Content/Paks/UETests-Wasm.ucas?v=$GITHUB_SHA" -o sample
           test "$(wc -c < sample)" = 32
