@@ -28,7 +28,7 @@ async function boot(){
  }
  document.body.dataset.renderer='webgl2';
  status.textContent='Loading the hall…';
- const {launch}=await import('./webgl/play.js');
+ const {launch}=await import('./webgl/play.js?v=67d94f5b69fe239b');
  await launch();
 }
 boot().catch(e=>{
